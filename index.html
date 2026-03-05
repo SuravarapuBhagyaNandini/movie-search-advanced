@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Advanced Movie Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+    <h1>🎬 Movie Explorer</h1>
+    <button onclick="toggleMode()">🌙 Toggle Mode</button>
+</div>
+
+<div class="search-section">
+    <input type="text" id="searchInput" placeholder="Search movie...">
+    <input type="number" id="yearInput" placeholder="Filter by year">
+    <button onclick="searchMovies()">Search</button>
+</div>
+
+<h2>🔥 Trending Movies</h2>
+<div id="trendingMovies" class="movie-grid"></div>
+
+<h2>🔍 Search Results</h2>
+<div id="searchResults" class="movie-grid"></div>
+
+<h2>❤️ Favorites</h2>
+<div id="favorites" class="movie-grid"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

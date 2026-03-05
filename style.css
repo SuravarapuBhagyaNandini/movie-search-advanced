@@ -1,0 +1,53 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #111;
+    color: white;
+    transition: 0.3s;
+}
+
+.light-mode {
+    background-color: #f4f4f4;
+    color: black;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: #222;
+}
+
+.search-section {
+    padding: 20px;
+    text-align: center;
+}
+
+.search-section input {
+    padding: 8px;
+    margin: 5px;
+}
+
+button {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.movie-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.movie-card {
+    width: 200px;
+    background: #1e1e1e;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.movie-card img {
+    width: 100%;
+    border-radius: 8px;
+}
